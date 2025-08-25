@@ -70,3 +70,15 @@ Before running the code, please download the corresponding data, including the C
 - [Avazu Dataset](https://drive.google.com/drive/folders/1DgObgU00Kh9l-j8XmxBkyA8-sRHKW1sl?usp=drive_link) 
 - [BAF Dataset](https://drive.google.com/drive/folders/14KHAyLmm8znRNjUN83RdQ8lccWrQYGvn?usp=drive_link) 
 - [Credit Dataset](https://drive.google.com/drive/folders/1zP7jdJx0rpUtVmVTB_4N5XUmf6HatkwY?usp=drive_link) 
+
+# Citation
+Please cite this paper as:
+```
+@misc{cryptoeprint:2025/1451,
+      author = {Ivan Tjuawinata and Yann Fraboni and Ziyao Liu and Jun Zhao and Pu Duan and Kwok-Yan Lam},
+      title = {{MUSE}-{VFL}: Multi-party Unified System for Private and Communication Efficient Backpropagation in Vertical Federated Learning},
+      howpublished = {Cryptology {ePrint} Archive, Paper 2025/1451},
+      year = {2025},
+      url = {https://eprint.iacr.org/2025/1451}
+}
+'''
