@@ -1,6 +1,6 @@
 
 # MUSE-VFL: Multi-party Unified System for Private and Communication Efficient Backpropagation in Vertical Federated Learning
-This repository contains the code for the experiments presented in [paper;URL]. Detailed explanations and results can be found therein.
+This repository contains the code for the experiments presented in [Paper](https://eprint.iacr.org/2025/1451). Detailed explanations and results can be found therein.
 
 
 The four subfolders for CPP-codes and HE-codes in this repository correspond to the four ML tasks over plaintext and ciphertext described in the experiments section of the paper: MNIST, Avazu, Credit, and BAF.
